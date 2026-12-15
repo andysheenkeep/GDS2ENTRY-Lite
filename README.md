@@ -14,7 +14,7 @@
 
 ## 下載
 
-**[⬇ 下載 GDS2ENTRY-Lite-V1-0.html](GDS2ENTRY-Lite-V1-0.html)**（約 258 KB）
+**[⬇ 下載 GDS2ENTRY-Lite-V1-0.html](../../releases/latest/download/GDS2ENTRY-Lite-V1-0.html)**（約 258 KB）
 
 > 注意：在 GitHub 網頁上點 HTML 檔只會顯示原始碼。請用上面的連結下載，或到 [Releases](../../releases) 下載，存到電腦後用Safari瀏覽器打開即可。
 
@@ -89,7 +89,7 @@ Download it, open it in your Safari browser, and drop in a `.gds` file. All pars
 
 ## Download
 
-**[⬇ Download GDS2ENTRY-Lite-V1-0.html](GDS2ENTRY-Lite-V1-0.html)** (~258 KB)
+**[⬇ download GDS2ENTRY-Lite-V1-0.html](../../releases/latest/download/GDS2ENTRY-Lite-V1-0.html)**（約 258 KB）
 
 > Note: clicking an HTML file on GitHub only shows its source. Use the link above, or grab it from [Releases](../../releases), save it to your computer, and open it with a browser.
 
