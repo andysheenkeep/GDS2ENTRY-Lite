@@ -1,6 +1,6 @@
 # GDS2ENTRY Lite
 
-該README由AI生成
+該README由AI生成 #GDSII viewer #EDA
 
 此HTML檔僅有中文本，為求精準，不提供多國翻譯，但開源，可自行修改為多國語言。
 
